@@ -58,6 +58,13 @@ const course = {
 const {crname:name} = course
 console.log(name);
 
+[
+    {},
+    {},
+    {}
+
+]
+
 
 
 

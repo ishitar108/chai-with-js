@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Changer</title>
+    <link rel="stylesheet" href="style1.css"/>
+</head>
+<body>
+    <h1>Color Scheme Switcher</h1>
+    <div class="color">
+      <div class="button" id="grey"></div>
+      <div class="button" id="blue"></div>
+      <div class="button" id="pink"></div>
+      <div class="button" id="green"></div>
+    </div>
+    
+</body>
+<script>
+  const a=document.querySelectorAll('.button')
+  console.log(a)
+  const b=document.querySelector("body")
+  a.forEach(function(button){
+    console.log(button)
+  button.addEventListener('click',function(e){
+    console.log(e.target);
+    if(e.target.id ==="grey"){
+      b.style.backgroundColor=e.target.id;
+    }
+    if(e.target.id ==="blue"){
+      b.style.backgroundColor=e.target.id;
+    }
+    if(e.target.id ==="pink"){
+      b.style.backgroundColor=e.target.id;
+    }
+    if(e.target.id ==="green"){
+      b.style.backgroundColor=e.target.id;
+    }
+  })
+  });
+</script>
+</html>

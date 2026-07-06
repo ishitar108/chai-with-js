@@ -1,0 +1,27 @@
+h1{
+    display: flex;
+    justify-content: center;
+}
+.color{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.button{
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+}
+#grey{
+    background-color: grey;
+}
+#blue{
+     background-color: blue;
+}
+#pink{
+     background-color: pink;
+}
+#green{
+     background-color: green;
+}

@@ -1,0 +1,36 @@
+h1{
+    display: flex;
+    justify-content: center;
+}
+.h{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#button{
+     display: block;
+     margin: 20px auto;
+     background-color: beige;
+}
+#results{
+    display: block;
+    text-align: center;
+     margin: 20px auto;
+}
+.guide{
+     display: flex;
+    justify-content: center;
+}
+#m{
+    padding-top: 100px;
+}
+.form{
+width:100%;
+padding: 30px;
+background-image:url("https://images.pexels.com/photos/40751/running-runner-long-distance-fitness-40751.jpeg?cs=srgb&dl=pexels-pixabay-40751.jpg&fm=jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+border-radius: 10px;
+color: white;
+}
